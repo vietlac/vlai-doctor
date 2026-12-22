@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.11.1] - 2026-12-22
+
+- feat: update `.gitignore` generation logic based on project type selection
+
 ## [0.11.0] - 2026-12-18
 
 - feat: add documentation for renaming `data/` to `wip/` proposal and its implications
