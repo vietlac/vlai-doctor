@@ -61,6 +61,22 @@ vl update
 
 `vl update` báo lỗi thì cập nhật bằng tay: tải zip mới ở trang Releases, nhấp đúp `vl_doctor` như lúc cài. Bản mới tự đè lên bản cũ.
 
+### Nâng cấp dự án đã tạo
+
+`vl update` chỉ thay chương trình `vl`. Muốn dự án đã tạo dùng quy ước mới (AGENTS.md, README trong `.dev/`…), mở terminal trong thư mục dự án, commit hết thay đổi, rồi chạy:
+
+```sh
+vl upgrade --dry-run   # xem trước, không ghi gì
+vl upgrade             # áp dụng (hỏi xác nhận)
+```
+
+- File bạn chưa sửa được cập nhật. Phần bạn viết **ngoài** khối `vl` trong `AGENTS.md`, `README.md`, `.gitignore` được giữ nguyên. File của dự án (`STATUS.md`, `VERSION`, ý tưởng, trí nhớ…) không bao giờ bị đụng.
+- File bạn đã sửa không bị ghi đè: bản mới nằm ở `<file>.vl-new`. Gộp vào file gốc (hoặc nhờ AI), xóa file `.vl-new`, rồi commit.
+- `vl doctor` chạy trong dự án sẽ nhắc khi dự án dùng quy ước cũ.
+- Dự án tạo bằng `vl` 0.3.x trở về trước (chưa có `.dev/vl.yaml`): gộp tay template mới một lần, rồi chạy `vl upgrade --adopt`.
+
+Cần `vl` 0.12.0 trở lên.
+
 ## Gỡ cài đặt
 
 ```sh
