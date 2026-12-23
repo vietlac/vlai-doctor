@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.12.1] - 2026-12-23
+
+- fix: clear Vietnamese error when the current directory can no longer be read
+
 ## [0.12.0] - 2026-12-23
 
 - feat: add vl upgrade (--dry-run, --yes, --adopt) and project upgrade reminder in vl doctor
