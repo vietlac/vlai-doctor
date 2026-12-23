@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.11.2] - 2026-12-23
+
+- feat(template): add end-of-session remote sync convention to AGENTS.md template
+
 ## [0.11.1] - 2026-12-22
 
 - feat: update `.gitignore` generation logic based on project type selection
