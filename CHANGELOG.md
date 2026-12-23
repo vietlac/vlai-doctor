@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.12.0] - 2026-12-23
+
+- feat: add vl upgrade (--dry-run, --yes, --adopt) and project upgrade reminder in vl doctor
+
 ## [0.11.2] - 2026-12-23
 
 - feat(template): add end-of-session remote sync convention to AGENTS.md template
