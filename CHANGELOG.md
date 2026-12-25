@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.13.0] - 2026-12-25
+
+- Không có thay đổi tính năng hay sửa lỗi.
+
 ## [0.12.2] - 2026-12-25
 
 - fix: error codes and clearer messages with next steps for every command
