@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.12.2] - 2026-12-25
+
+- fix: error codes and clearer messages with next steps for every command
+- fix: vl update keeps working when the GitHub API rate limit is hit
+
 ## [0.12.1] - 2026-12-23
 
 - fix: clear Vietnamese error when the current directory can no longer be read
